@@ -6,6 +6,7 @@ import {
   Download,
   ExternalLink,
   Folder,
+  GraduationCap,
   Hand,
   Lightbulb,
   Mail,
@@ -39,10 +40,12 @@ import { portfolioData } from "../../../data/portfolio-data"
 
 const navItems = [
   { id: "accueil", label: "Accueil", icon: ShipWheel },
-  { id: "a-propos", label: "A propos", icon: UserRound },
-  { id: "competences", label: "Competences", icon: Code2 },
+  { id: "a-propos", label: "À propos", icon: UserRound },
+  { id: "competences", label: "Compétences", icon: Code2 },
   { id: "liste-projets", label: "Projets", icon: Folder },
-  { id: "experience", label: "Experience", icon: BriefcaseBusiness },
+  { id: "experience", label: "Parcours", icon: BriefcaseBusiness },
+  { id: "formation", label: "Formation", icon: GraduationCap },
+  { id: "reseaux", label: "Contenu", icon: SiYoutube },
   { id: "contact", label: "Contact", icon: Mail },
 ]
 
@@ -61,8 +64,8 @@ const socials = [
   {
     name: "TikTok",
     account: "@zotamine",
-    followers: "4",
-    count: 4,
+    followers: "8",
+    count: 8,
     url: "https://www.tiktok.com/@zotamine",
     label: "tiktok.com/@zotamine",
     icon: SiTiktok,
@@ -83,8 +86,8 @@ const socials = [
   {
     name: "Facebook",
     account: "Zotamine",
-    followers: "0",
-    count: 0,
+    followers: "2",
+    count: 2,
     url: "https://www.facebook.com/profile.php?id=61596371925533",
     label: "facebook.com/profile.php?id=61596371925533",
     icon: SiFacebook,
@@ -360,19 +363,8 @@ export function Dashboard() {
 
         <div className="mb-[22px] mt-auto flex w-full flex-col items-center max-[860px]:hidden">
           <span className="mb-[14px] h-[2px] w-[130px] bg-gradient-to-r from-transparent via-[#d9b97a] to-transparent" />
-          <p className="-rotate-[4deg] text-center font-note text-[17px] leading-[1.35] text-[#1b2540] dark:text-[#e8dfcb]">
-            Construire<br />
-            des solutions utiles,<br />
-            pour une <span className="relative inline-block">Afrique
-              <svg className="absolute -bottom-[4px] left-0 h-[6px] w-full" viewBox="0 0 100 6" preserveAspectRatio="none" fill="none">
-                <path d="M1 4 C 25 1, 70 1, 99 3" stroke="#1f61ca" strokeWidth="2.5" strokeLinecap="round" />
-              </svg>
-            </span><br />
-            plus connectée.
-          </p>
-          <svg className="mt-[8px] h-[8px] w-[110px] -rotate-[4deg]" viewBox="0 0 110 8" preserveAspectRatio="none" fill="none">
-            <path d="M2 5 C 30 2, 80 2, 108 4" stroke={isDarkMode ? "#e8dfcb" : "#1b2540"} strokeWidth="2" strokeLinecap="round" />
-          </svg>
+    
+         
         </div>
         <div className="flex items-center gap-[16px] text-[#1b2540] dark:text-[#e8dfcb] max-[860px]:mt-[28px]">
           <a className="transition-colors hover:text-[#1f61ca]" href={`https://${portfolioData.profile.github}`} target="_blank" rel="noreferrer" aria-label="GitHub"><SiGithub className="h-[24px] w-[24px]" /></a>
@@ -403,12 +395,11 @@ export function Dashboard() {
             </h1>
 
             <h2 className="mb-[16px] mt-[30px] max-w-[640px] font-note text-[clamp(20px,2vw,27px)] leading-[1.4] dark:text-[#e8dfcb]">
-              Ingénieur logiciel | IoT &amp; Cloud DevOps |<br />
-              Tests logiciels &amp; QA
+              {portfolioData.profile.title}
             </h2>
 
             <p className="max-w-[540px] font-note text-[clamp(17px,1.5vw,21px)] leading-[1.55] text-[#27334e] dark:text-[#d3ccbb]">
-              Passionné par la technologie, je conçois des applications modernes, performantes et utiles.
+              {portfolioData.profile.summary}
             </p>
 
             <div className="mt-[34px] flex gap-[16px] max-[560px]:flex-col">
@@ -446,8 +437,8 @@ export function Dashboard() {
             />
 
             <div className="absolute right-0 top-[40px] w-[170px] rotate-[3deg] bg-[#fde68a] px-[20px] pb-[16px] pt-[26px] font-hand text-[24px] leading-[1.25] shadow-[3px_8px_14px_rgba(0,0,0,.14)] dark:text-gray-600">
-              Coder<br />Innover<br />
-              <span className="inline-block border-b-2 border-[#1b2540]">Partager</span>
+              Concevoir<br />Déployer<br />
+              <span className="inline-block border-b-2 border-[#1b2540]">Fiabiliser</span>
             </div>
           </div>
         </section>
@@ -458,7 +449,7 @@ export function Dashboard() {
               <Tape className="-rotate-[3deg]" />
               <h3 className={titleClass}>
                 <UserRound className="h-[30px] w-[30px] text-[#1f61ca]" />
-                <span>A propos de moi</span>
+                <span>À propos de moi</span>
               </h3>
               <p className="mt-[22px] font-note text-[17px] leading-[1.65] dark:text-[#d3ccbb]">{portfolioData.profile.bio}</p>
               <a href="#experience" className="mt-[18px] inline-flex min-h-[40px] items-center gap-2 rounded-full border-[1.5px] border-[#27334e]/60 bg-white/70 px-[18px] font-note text-[15px] transition-colors duration-200 hover:bg-[#e8eef8] hover:text-[#1f61ca] dark:border-white/30 dark:bg-[#20232c] dark:text-[#eee7d7] dark:hover:bg-[#34415a]">
@@ -512,7 +503,7 @@ export function Dashboard() {
         </div>
 
         <section id="liste-projets" className="scroll-mt-5 pb-[20px] pt-[70px]">
-          <SectionHeading className="mb-[34px]">Mes projets professionnels</SectionHeading>
+          <SectionHeading className="mb-[34px]">Projets sélectionnés</SectionHeading>
           <div className="grid grid-cols-3 gap-[26px] max-[860px]:grid-cols-2 max-[560px]:grid-cols-1">
             {portfolioData.projects.map((project) => (
               <article key={project.id} className="relative flex min-h-[320px] flex-col rounded-[14px_10px_16px_10px/10px_16px_10px_14px] border-[1.5px] border-[#27334e]/15 bg-[#fffdf7] p-[18px] pt-[22px] text-[#27334e] transition-colors duration-200 hover:bg-[#f4f0e5] dark:border-white/15 dark:bg-[#292d3a] dark:text-[#eee7d7] dark:hover:bg-[#353a49] odd:-rotate-[.6deg] even:rotate-[.8deg]">
@@ -533,7 +524,7 @@ export function Dashboard() {
         </section>
 
   <section id="experience" className="scroll-mt-5 pb-[20px] pt-[70px]">
-  <SectionHeading className="mb-[40px]">Expérience</SectionHeading>
+  <SectionHeading className="mb-[40px]">Parcours professionnel</SectionHeading>
 
   <div className="relative pl-[38px] max-[560px]:pl-[26px]">
     {/* Frise verticale en pointillés */}
@@ -603,10 +594,33 @@ export function Dashboard() {
   </div>
 </section>
 
+        <section id="formation" className="scroll-mt-5 pb-[20px] pt-[70px]">
+          <SectionHeading className="mb-[34px]">Formation</SectionHeading>
+          <div className="grid grid-cols-2 gap-[26px] max-[760px]:grid-cols-1">
+            {portfolioData.education.map((education) => (
+              <article
+                key={education.id}
+                className="relative rounded-[14px_10px_16px_10px/10px_16px_10px_14px] border-[1.5px] border-[#27334e]/15 bg-[#fffdf7] p-[24px] text-[#27334e] transition-colors duration-200 hover:bg-[#f4f0e5] dark:border-white/15 dark:bg-[#292d3a] dark:text-[#eee7d7] dark:hover:bg-[#353a49]"
+              >
+                <span className="absolute -top-[13px] left-1/2 h-[24px] w-[72px] -translate-x-1/2 -rotate-[3deg] bg-[#e6d3a8]/80" />
+                <div className="mb-[12px] flex flex-wrap items-center justify-between gap-2">
+                  <time className="font-note text-[15px] text-[#315da1] dark:text-[#a8c7fa]">{education.period}</time>
+                  <span className="rounded-full border border-[#9ab0d4] px-[10px] py-[2px] font-note text-[13px] text-[#315da1] dark:border-[#526788] dark:text-[#a8c7fa]">
+                    {education.status}
+                  </span>
+                </div>
+                <h3 className="font-hand text-[23px] font-bold text-[#1b2540] dark:text-white">{education.degree}</h3>
+                <p className="mt-[4px] font-note text-[17px] dark:text-[#d3ccbb]">{education.school}</p>
+                <p className="mt-[12px] font-note text-[16px] leading-[1.5] dark:text-[#d3ccbb]">{education.description}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
         <section id="reseaux" className="scroll-mt-5 pb-[20px] pt-[70px]">
-          <SectionHeading className="mb-[14px]">Réseaux sociaux &amp; création de contenu</SectionHeading>
+          <SectionHeading className="mb-[14px]">Création de contenu</SectionHeading>
           <p className="mb-[40px] max-w-[640px] font-note text-[19px] leading-[1.55] text-[#27334e] dark:text-white">
-            Je partage des tutos autour du développement, du DevOps et de l’IA.
+            Je publie des tutoriels et des retours d’expérience autour du développement logiciel, du DevOps et de l’intelligence artificielle.
           </p>
           <div className="grid grid-cols-4 gap-[26px] max-[1100px]:grid-cols-2 max-[560px]:grid-cols-1">
             {socials.map(({ name, account, followers, count, url, label, icon: Icon, color, bg }) => (
@@ -636,11 +650,11 @@ export function Dashboard() {
         </section>
 
         <section id="contact" className="mt-[60px] min-h-[300px] rounded-[255px_20px_225px_20px/20px_225px_20px_255px] border-[1.5px] border-[#e1dfd5] bg-[#fff7d9]/90 text-center transition-colors duration-300 dark:border-white/15 dark:bg-[#292d3a]">
-          <SectionHeading className="mb-[30px] mt-[50px]">Travaillons ensemble</SectionHeading>
-          <p className="mb-[24px] font-note text-[16px] dark:text-[#d3ccbb]">Une idee, un projet ou simplement envie d'en discuter ? Ecrivez-moi.</p>
+          <SectionHeading className="mb-[30px] mt-[50px]">Échangeons sur votre projet</SectionHeading>
+          <p className="mb-[24px] font-note text-[16px] dark:text-[#d3ccbb]">Vous avez un projet, une opportunité ou une question ? Contactez-moi par e-mail ou WhatsApp.</p>
           <div className="flex flex-wrap justify-center gap-[12px]">
             <a className="flex min-h-[46px] w-max items-center justify-center gap-[9px] rounded-[255px_14px_225px_14px/14px_225px_14px_255px] bg-[#1f61ca] px-5 text-[14px] font-bold text-white transition-colors duration-200 hover:bg-[#184fae]" href={`mailto:${portfolioData.profile.email}`}>
-              <Mail /> Ecrire à Sosthene
+              <Mail /> Me contacter par e-mail
             </a>
             <a className="flex min-h-[46px] w-max items-center justify-center gap-[9px] rounded-[255px_14px_225px_14px/14px_225px_14px_255px] bg-[#25d366] px-5 text-[14px] font-bold text-white transition-colors duration-200 hover:bg-[#1da851]" href="https://wa.me/221773101160" target="_blank" rel="noreferrer">
               <FaWhatsapp className="h-[18px] w-[18px]" /> WhatsApp · +221 77 310 11 60

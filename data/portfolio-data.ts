@@ -1,12 +1,15 @@
 export const portfolioData = {
   profile: {
     name: "Sosthène Mounsambote",
-    title: "Ingénieur logiciel | IoT, Cloud, DevOps & QA",
+    title: "Ingénieur logiciel · IoT, Cloud & DevOps · Qualité logicielle (QA)",
     email: "sosthenemounsambote14@gmail.com",
     website: "sosthenemounsambote.com",
     phone: "+221 77 310 11 60",
     github: "github.com/sosthene14",
-    bio: "Titulaire d'une Licence en Génie Informatique et actuellement en Master Génie Logiciel à l'IPD, je me suis spécialisé en développement Full Stack depuis plusieurs années. Fort d'une expérience progressive allant du freelance au CDI, je conçois des applications web robustes et maîtrise les pratiques DevOps modernes.",
+    summary:
+      "Je transforme des besoins métier en applications web et mobiles fiables, connectées et prêtes à être déployées.",
+    bio:
+      "Ingénieur logiciel spécialisé en développement web et mobile, IoT et DevOps, je conçois des outils métier connectés et contribue à leur déploiement, de l’interface à l’infrastructure. Mon expérience couvre le développement full-stack, l’intégration de données IoT et l’automatisation des mises en production. Je poursuis actuellement un Master en Génie logiciel à l’IPD, après une Licence en Génie informatique.",
   },
 
   experiences: [
@@ -17,7 +20,7 @@ export const portfolioData = {
       company: "GATS",
       type: "CDI",
       description:
-        "Conception et déploiement d’une plateforme de gestion et de suivi de stations-service : web, mobile, IoT et infrastructure.",
+        "Développement full-stack et mise en place de l’infrastructure d’une plateforme de gestion de stations-service, avec applications web et mobile et collecte de données IoT.",
       technologies: [
         "React",
         "Ant Design",
@@ -30,11 +33,11 @@ export const portfolioData = {
         "GitLab CI/CD",
       ],
       responsibilities: [
-        "Développement de tableaux de bord web (React, Ant Design) pour superviser les stations, cuves, budgets, partenaires et tickets de ravitaillement.",
-        "Création d’une application mobile React Native / Expo pour gérer les allocations carburant avec QR code et profils client et pompiste.",
-        "Intégration IoT : collecte en temps réel des niveaux, volumes, températures et niveaux d’eau des jauges via MQTT, stockage des séries temporelles sur MongoDB et configuration des jauges par cuve.",
-        "Mise en place de l’infrastructure : cluster Kubernetes (K3s), reverse proxy Nginx, certificats SSL, conteneurisation et pipelines GitLab CI/CD avec runners dédiés.",
-        "Évaluation de la sécurité des intégrations fournisseurs et recommandations de renforcement.",
+        "Concevoir des tableaux de bord React et Ant Design pour le suivi des stations, des cuves, des budgets, des partenaires et des tickets de ravitaillement.",
+        "Développer une application React Native / Expo pour gérer les allocations de carburant par QR code, avec des parcours adaptés aux clients et aux pompistes.",
+        "Intégrer les jauges connectées via MQTT pour collecter les niveaux, volumes, températures et niveaux d’eau, puis stocker les séries temporelles dans MongoDB.",
+        "Déployer un cluster K3s et configurer Nginx, les certificats SSL, la conteneurisation et les pipelines GitLab CI/CD avec runners dédiés.",
+        "Évaluer la sécurité des intégrations fournisseurs et formuler des recommandations de renforcement.",
       ],
       link: "",
     },
@@ -45,13 +48,13 @@ export const portfolioData = {
       company: "Rostel High Tech",
       type: "CDD",
       description:
-        "Développement et maintenance d’applications web et mobiles, de la conception à la mise en production.",
+        "Réalisation et évolution d’applications web et mobiles, de l’implémentation des interfaces à la gestion des API et des données.",
       technologies: ["React", "Express", "PostgreSQL"],
       responsibilities: [
-        "Développement et maintenance d'applications web",
-        "Conception d'API REST sécurisées",
-        "Intégration et modélisation de bases PostgreSQL",
-        "Correction de bugs et amélioration continue",
+        "Développer et faire évoluer des applications web et mobiles.",
+        "Concevoir et intégrer des API REST avec Express.",
+        "Modéliser et exploiter des bases de données PostgreSQL.",
+        "Diagnostiquer les anomalies et livrer des correctifs.",
       ],
       link: "",
     },
@@ -62,29 +65,28 @@ export const portfolioData = {
       company: "Reaxion",
       type: "Prestataire",
       description:
-        "Développement d’applications web sur mesure pour les clients de l’agence.",
+        "Conception d’applications web sur mesure pour répondre aux besoins des clients de l’agence.",
       technologies: ["Next.js", "Django", "MongoDB"],
       responsibilities: [
-        "Développement d'applications web sur mesure",
-        "Intégration front-end avec Next.js",
-        "Mise en place de back-ends Django",
-        "Modélisation de bases de données MongoDB",
+        "Réaliser des interfaces web avec Next.js.",
+        "Développer des fonctionnalités backend avec Django.",
+        "Structurer et intégrer les données dans MongoDB.",
       ],
       link: "",
     },
     {
       id: 4,
       period: "2021 – 2022",
-      title: "Infographiste",
+      title: "Infographiste indépendant",
       company: "Groupe TASNIM",
       type: "Freelance",
       description:
-        "Conception d’affiches et de flyers pour des clients locaux en tant qu’indépendant.",
+        "Création de supports de communication visuelle pour des clients locaux, en tant qu’indépendant.",
       technologies: ["Photoshop", "Illustrator"],
       responsibilities: [
-        "Conception d'affiches et de flyers",
-        "Création d'identités visuelles",
-        "Retouche photo et montage graphique",
+        "Concevoir des affiches et des flyers adaptés aux besoins des clients.",
+        "Créer des éléments d’identité visuelle.",
+        "Réaliser des retouches photo et des compositions graphiques.",
       ],
       link: "",
     },
@@ -98,7 +100,7 @@ export const portfolioData = {
       school: "IPD — Institut Polytechnique de Dakar",
       status: "En cours",
       description:
-        "Formation avancée axée sur l'architecture logicielle, les méthodologies Agile/DevOps et la conception de solutions web scalables et performantes.",
+        "Approfondissement du génie logiciel, de l’architecture des applications et des pratiques Agile et DevOps.",
       objectives: [
         "Maîtrise approfondie des architectures logicielles modernes",
         "Expertise en méthodologies Agile et DevOps",
@@ -113,7 +115,7 @@ export const portfolioData = {
       school: "UNIPRO — Univers Professionnelle",
       status: "Obtenu",
       description:
-        "Formation fondamentale en informatique couvrant la programmation, les bases de données, les réseaux et le développement d'applications web.",
+        "Formation en programmation, bases de données, réseaux et développement d’applications.",
       objectives: [
         "Fondamentaux de la programmation et des algorithmes",
         "Conception et gestion de bases de données",
@@ -228,7 +230,7 @@ export const portfolioData = {
       id: 8,
       name: "Vidzo",
       description:
-        "Une vidéo. Trois réseaux. Publiez vos vidéos et photos sur TikTok, Instagram et Facebook depuis une seule plateforme web.",
+        "Plateforme web de publication multiréseau permettant de diffuser des vidéos et des photos sur TikTok, Instagram et Facebook depuis une interface unique.",
       technologies: ["Vidéo", "TikTok", "Instagram", "Facebook"],
       category: "Web Development",
       link: "https://vidzo.app/",
@@ -238,7 +240,7 @@ export const portfolioData = {
       id: 9,
       name: "GATS Energy",
       description:
-        "Plateforme de gestion de flotte et d’allocation sécurisée de carburant. L’IoT aide les organisations à suivre et contrôler les consommations.",
+        "Plateforme de gestion des stations-service et des allocations de carburant, avec intégration de données IoT pour suivre les niveaux de cuves et les consommations.",
       technologies: ["IoT", "Gestion de flotte", "Suivi carburant", "Sécurité"],
       category: "Web Development",
       link: "",
@@ -248,7 +250,7 @@ export const portfolioData = {
       id: 10,
       name: "AutoDiag",
       description:
-        "Solution de diagnostic automobile connectée : des dispositifs IoT transmettent les pannes détectées sur les véhicules pour faciliter leur identification.",
+        "Solution de diagnostic automobile connecté qui transmet les anomalies détectées par des dispositifs IoT afin d’en faciliter le suivi.",
       technologies: ["IoT", "Diagnostic automobile", "Véhicules connectés"],
       category: "Web Development",
       link: "",
@@ -258,7 +260,7 @@ export const portfolioData = {
       id: 7,
       name: "RoxShield",
       description:
-        "Plateforme de sensibilisation et de formation à la cybersécurité : simulations de phishing, formations, quiz, suivi de progression et certifications.",
+        "Plateforme de sensibilisation à la cybersécurité proposant des simulations de phishing, des formations, des quiz et le suivi de la progression.",
       technologies: ["TypeScript", "Next.js", "NestJS", "PostgreSQL", "Docker"],
       category: "Web Development",
       link: "https://roxshield.com/",
@@ -267,8 +269,8 @@ export const portfolioData = {
     {
       id: 1,
       name: "ROCOLIS",
-      description: "Logistique collaborative et suivi en temps réel",
-      technologies: ["Spring Boot", "React", "Docker", "NodeJs"],
+      description: "Plateforme de logistique collaborative avec suivi des opérations en temps réel.",
+      technologies: ["Spring Boot", "React", "Docker", "Node.js"],
       category: "Web Development",
       link:"https://rocolis.com",
       image: "/rocolis.PNG"
@@ -276,7 +278,7 @@ export const portfolioData = {
     {
       id: 3,
       name: "EatSafe",
-      description: "Plateforme complète de gestion de restauration",
+      description: "Application web de gestion des opérations d’un établissement de restauration.",
       technologies: ["Django", "React", "PostgreSQL"],
       category: "Web Development",
       link:"http://eatsafe.pro",
